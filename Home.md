@@ -1,5 +1,3 @@
-Welcome to the koreader-coverbrowserclean wiki!
+[[Installation]]
 
-[[Plugin Install]]
-
-[[Calibre Page Count Config]]
+[[Calibre Configuration]]
