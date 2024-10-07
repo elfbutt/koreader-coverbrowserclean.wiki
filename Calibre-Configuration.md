@@ -3,7 +3,7 @@ These steps require the following: You have Calibre installed and a library alre
 
 * Click Preferences, then "Plugins" and "Get New Plugins"
 * In the "Filter by name" box type "count"
-* Click on "Count Pages" by Grant Drake and click "Install" and agree to any prompts that follow, including restarting Calibre. Details about this plugin can be found here: https://github.com/kiwidude68/calibre_plugins/tree/main/count_pages
+* Click on "Count Pages" by Grant Drake and click "Install" and agree to any prompts that follow, including restarting Calibre. Details about this plugin can be [found here](https://github.com/kiwidude68/calibre_plugins/tree/main/count_pages).
 
 # Configure Plugin
 * Configure column for page count data exactly as follows:
