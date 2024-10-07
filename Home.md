@@ -1,3 +1,3 @@
 [[Installation]]
 
-[[Calibre Configuration]]
+[[Configure Calibre Page Counts]]
