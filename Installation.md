@@ -26,3 +26,6 @@ New settings are available by going to the top menu in KOReader, tapping the fil
 If after ejecting, you do not see the new UI:
 * Please make sure you disabled "Cover browser" in the first step. This plugin will disable itself automatically if Cover Browser is ever enabled. 
 * Check to make sure the fonts and icons are in the right location. This plugin will disable itself automatically if these necessary files aren't found in the expected location.
+
+# Uninstall
+To remove the plugin, disable it in KOReader (with reboot), then delete the `projecttitle.koplugin` folder from your device. You may also delete the `PT_bookinfo_cache.sqlite` file from the KOreader settings folder, the additional fonts and icons. Thanks for giving it a try.
