@@ -10,6 +10,11 @@ These steps are written for Kobo device owners, who have KOReader installed to `
 * Eject your device. Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and enable (check) "Project Title". Tap "Restart Now."
 * You should see the new interface. You may wish to configure the new gestures now, or enable the autoscan setting. You may also wish to tap the icon in the upper-right of the new header, and tap "Extract and cache book information" as the cache from Cover Browser is separate from this plugin.
 
+# Gestures
+Two new gestures are available under "File browser" marked with the plugin name. The functions will increase or decrease by 1, the items per page in the list modes. In cover grid mode, the changes only happen when you are using the same number for columns and rows. ie: 3x3 will change to 2x2 or 4x4, but an uneven 4x2 will never change in either direction. 
+
+* Increase Items Per Page: This fits more items on the screen which results in smaller covers. Suggestion: Map under `Spread`
+* Decrease Items Per Page: This fits fewer items on the screen which results in larger covers. Suggestion: Map under `Pinch`
 
 # Troubleshooting
 If after ejecting, you do not see the new UI:
