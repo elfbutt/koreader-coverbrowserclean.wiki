@@ -21,7 +21,7 @@ These steps require the following: You have Calibre installed and a library alre
 * Scan a book or two for page count by right clicking and going to the "Count Pages" sub-menu. Update the counts, and verify numbers are appearing in the new column, and that the numbers make sense. Books aren't normally 7 or 83,000 pages long, so if you see strange numbers here, check your Count Pages plugin settings.
 * Send books to your device and verify that the progress bars appear as expected. Progress bars show different lengths for books up to 750 pages, and then show an indicator that the book is so large the progress bar was shortened to fit the space available.
 
-# Optional (for Faster Book loading in KOReader)
+# Optional (for Faster Book Loading in KOReader)
 The default method for obtaining these Calibre plugin page counts on your device is by looking inside the EPUB file for the OPF metadata file that Calibre modifies to include custom columns. This could be slow on some devices. A faster method is to include the page count at the end of the filename when syncing or sending the file to your device.
 
 * After following the steps above, locate the "Save Template" for your device. It is probably in one of the two locations below. There are others but they are less common, such as the per-device config for user-defined USB devices.
