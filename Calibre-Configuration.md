@@ -27,5 +27,6 @@ The default method for obtaining these Calibre plugin page counts on your device
 * After following the steps above, locate the "Save Template" for your device. It is probably in one of the two locations below. There are others but they are less common, such as the per-device config for user-defined USB devices.
 * Go to Preferences, "Saving Books To Disk" OR Preferences, "Sending Books to Device"
 * In the "Save template" text box you should see some text already. Leave that in place and add ` P({#pages})` exactly to the end. There must be a space between the end of the existing string and the P.
+* Now when you copy/sync books to your device the filename will have text like ` P(263)` added to the end, where the number is the page count from the plugin. 
 
 # Troubleshooting
