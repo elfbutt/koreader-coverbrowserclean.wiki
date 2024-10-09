@@ -43,7 +43,7 @@ The default method for obtaining these Calibre plugin page counts on your device
 | [[images/calibre-saving_files_to_disk.png]] | [[images/calibre-sending_files_to_devices.png]] | [[images/calibre-configure_user_def_usb_device.png]] |
 
 * In the "Save template" text box you should see some text already. Leave that in place and add ` P({#pages})` exactly to the end. There must be a space between the end of the existing string and the P.
-* Now when you copy/sync books to your device the filename will have text like ` P(263)` added to the end, where the number is the page count from the plugin. 
+* Now when you copy/sync books to your device the filename will have text like ` P(263)` added to the end, where the number is the page count from the plugin. Because the page number is right in the filename no additional time is needed to look for it!
 
 # Troubleshooting
 If page counts seem wrong or wildly incorrect, check the Algorithm setting in the Count Pages plugin configuration. 
