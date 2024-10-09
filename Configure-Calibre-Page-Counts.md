@@ -6,7 +6,7 @@ These steps require the following: You have Calibre installed and a library alre
 * Click on "Count Pages" by Grant Drake and click "Install" and agree to any prompts that follow, including restarting Calibre. Details about this plugin can be [found here](https://github.com/kiwidude68/calibre_plugins/tree/main/count_pages).
 
 # Configure Plugin
-* Configure column for page count data exactly as follows:
+* Configure column for page count data exactly as follows (CaSe MaTTerS!)
 * Click Preferences, then "Interface" and "Add your own columns". Click on `+` button.
 > > > | Field | Value | Comments |
 > > > | ----- | ----- | -------- |
