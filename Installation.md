@@ -1,4 +1,4 @@
-# Install The Plugin
+# Install the plugin
 These steps are written for Kobo device owners, who have KOReader installed to `.adds/koreader`, but should work on any device if you replace that location in the steps below with your KOReader installation folder.
 
 * Before plugging your device in: Show the top menu for KOReader. Tap the wrench icon, "More tools", "Plugin management", and disable (uncheck) "Cover browser". Tap "Restart Now."
@@ -20,7 +20,7 @@ Two new gestures are available under "File browser" marked with the plugin name.
 * Increase Items Per Page: This fits more items on the screen which results in smaller covers. Suggestion: Map under `Spread`
 * Decrease Items Per Page: This fits fewer items on the screen which results in larger covers. Suggestion: Map under `Pinch`
 
-# Display Settings and Autoscan
+# Display settings and autoscan feature
 New settings are available by going to the top menu in KOReader, tapping the filing cabinet, "Settings", and then the sub-menu for this plugin. 
 
 * The top items adjusting items per page should be self-explanatory. The options below adjust the text that appears alongside Author and Title when in the list views.
