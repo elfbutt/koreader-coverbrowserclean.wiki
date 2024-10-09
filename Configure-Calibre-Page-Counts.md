@@ -7,7 +7,7 @@ These steps require the following: You have Calibre installed and a library alre
 
 # Configure Plugin
 * Configure column for page count data exactly as follows (CaSe MaTTerS!)
-* Click Preferences, then "Interface" and "Add your own columns". Click on `+` button.
+* Click Preferences, then "Interface" and "Add your own columns". Click on `+` button, enter the following, leaving the other boxes empty.
 > > > | Field | Value | Comments |
 > > > | ----- | ----- | -------- |
 > > > | Lookup name: | pages | Mandatory
